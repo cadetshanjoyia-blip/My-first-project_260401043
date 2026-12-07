@@ -1,2 +1,9 @@
-# My First Project ## About This is my first GitHub repository created in ICT Lab. ## Student Info - Name: shan muhammad - Program: BSIT - Date:7 december, 2026 # My-first-project_260401043
-My first github repository
+# My First Project
+## About This is my first GitHub repository created in ICT Lab. 
+## Student Info - Name: shan muhammad -
+Program: BSIT -
+Date:7 december, 2026 
+## Skills I'm Learning 
+1 GitHub and version control 
+2 Programming fundamentals 
+3 ICT concepts 4 Clickup 
